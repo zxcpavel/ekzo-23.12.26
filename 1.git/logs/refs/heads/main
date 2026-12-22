@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 e6b28aec51b3977e01b8aebeae4ab89f7c510572 Student <student@example.com> 1797957442 +0000	commit (initial): Initial commit: skeleton, config, DB schema and complex SQL query
+e6b28aec51b3977e01b8aebeae4ab89f7c510572 afc2b390147e20ea3a26fff8e508151794be16e8 Student <student@example.com> 1797957442 +0000	commit: Add MVC: clients, memberships, views, routing, sessions, error handler demo
+afc2b390147e20ea3a26fff8e508151794be16e8 bbb0087f53d5acb4d0cdc682a38022402e0e120f Student <student@example.com> 1797957442 +0000	merge feature/api: Merge made by the 'ort' strategy.
